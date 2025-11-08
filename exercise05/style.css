@@ -1,0 +1,33 @@
+table,
+th,
+td {
+  border: 2px solid black;
+  border-collapse: collapse;
+}
+
+.nameOfExercise {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-style: italic;
+  color: red;
+}
+
+.header-center {
+  text-align: center;
+  width: 500px;
+}
+
+.img-style {
+  width: 200px;
+  height: 150px;
+  border-radius: 30px;
+}
+
+.form-margin-bottom {
+  margin-bottom: 20px;
+}
+
+.section-space {
+  margin-top: 30px;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exercise05</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="header-center">
+      <span class="nameOfExercise"
+        >bài 1: Tạo bảng có chứa thông tin sản phẩm trong cửa hàng của bạn:
+      </span>
+      <h1>My Store</h1>
+      <table cellpadding="10" cellspacing="10">
+        <tr>
+          <th>Item photo</th>
+          <th>Name</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td><img class="img-style" src="./cam.jpg" alt="cam" /></td>
+          <td>Oranges</td>
+          <td>$1 ea.</td>
+        </tr>
+        <tr>
+          <td><img class="img-style" src="" alt="banana" /></td>
+          <td>Bananas</td>
+          <td>$0.75/lb</td>
+        </tr>
+        <tr>
+          <td><img class="img-style" src="./luu.jpg" alt="pomegranates" /></td>
+          <td>Pomegranates</td>
+          <td>3 for $5</td>
+        </tr>
+        <tr>
+          <td><img class="img-style" src="" alt="gummy bears" /></td>
+          <td>Gummy Bears</td>
+          <td>$6 per bag</td>
+        </tr>
+        <tr>
+          <td><img class="img-style" src="./cai-xanh.jpg" alt="cai-xanh" /></td>
+          <td>Broccoli</td>
+          <td>$3 a head</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section-space">
+      <span class="nameOfExercise">bài 2: Tạo form đặt phòng khách sạn:</span>
+      <form>
+        <div class="form-margin-bottom">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="date">Date:</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="time">Time:</label>
+          <input type="time" id="time" name="time" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="numberOfGuests">Number of Guests:</label>
+          <input
+            type="text"
+            id="numberOfGuests"
+            name="numberOfGuests"
+            required
+          />
+        </div>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+
+    <div class="section-space">
+      <span class="nameOfExercise">bài 3: Tạo form mua xe</span>
+      <form>
+        <div class="form-margin-bottom">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" required />
+        </div>
+
+        <div class="form-margin-bottom">
+          <label for="car">Choose a Car:</label>
+          <select id="car" name="car" required>
+            <option value="Model1">Model 1</option>
+            <option value="Model2">Model 2</option>
+            <option value="Model3">Model 3</option>
+          </select>
+        </div>
+        <div class="form-margin-bottom">
+          <label for="color">Choose a Color:</label>
+          <select id="color" name="color" required>
+            <option value="Red">Red</option>
+            <option value="Blue">Blue</option>
+            <option value="Black">Black</option>
+          </select>
+        </div>
+        <div class="form-margin-bottom">
+          <label for="Quantity">Quantity:</label>
+          <input type="text" id="Quantity" name="Quantity" required />
+        </div>
+        <div class="form-margin-bottom">
+          <label for="time">Delivery Date:</label>
+          <input type="date" id="time" name="time" required />
+        </div>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+  </body>
+</html>
